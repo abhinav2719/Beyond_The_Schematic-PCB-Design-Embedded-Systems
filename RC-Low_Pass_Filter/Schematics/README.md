@@ -1,6 +1,8 @@
 
 ## Circuit Schematic
 
+## Circuit Schematic
+
 ![RC Low-Pass Filter Schematic](Schematics/4_1.png)
 
 ![RC Low-Pass Filter Schematic](4a.png)
