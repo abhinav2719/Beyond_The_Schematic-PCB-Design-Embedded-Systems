@@ -12,7 +12,6 @@ AC analysis was performed to study the frequency response and validate the theor
 
 ##  Objectives
 
-- Understand KiCad installation and project configuration.
 - Design an RC Low-Pass Filter schematic.
 - Perform AC analysis using the integrated SPICE simulator.
 - Analyze circuit behavior across a range of frequencies.
@@ -37,7 +36,6 @@ AC analysis was performed to study the frequency response and validate the theor
 ##  Theoretical Background
 
 An RC Low-Pass Filter allows low-frequency signals to pass through while attenuating high-frequency signals.
-
 
 Where:
 
@@ -70,7 +68,6 @@ The circuit passes frequencies below approximately 1.59 kHz with relatively low 
 ##  Simulation Configuration
 
 | Parameter | Value |
-|---|---|
 | Analysis Type | AC Analysis |
 | Start Frequency | 10 Hz |
 | Stop Frequency | 1 MHz |
