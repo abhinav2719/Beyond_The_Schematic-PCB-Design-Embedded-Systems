@@ -1,5 +1,5 @@
 
-# Lab 1: RC Low-Pass Filter Design & AC Simulation
+# Project 1: RC Low-Pass Filter Design & AC Simulation
 
 ### Circuit Design | Schematic Capture | SPICE Simulation | Frequency Response Analysis
 
@@ -74,7 +74,22 @@ The circuit passes frequencies below approximately 1.59 kHz with relatively low 
 | Stop Frequency | 1 MHz |
 | Points per Decade | 100 |
 
+
+##   Circuit Design
+
+![RC Low-Pass Filter](4a.png)
+![RC Low-Pass Filter](4_1.png)
+![RC Low-Pass Filter]5_1.png)
+![RC Low-Pass Filter](5_4.png)
+![RC Low-Pass Filter](5_6.png)
+
+
 ##  Results & Observations
+
+![RC Low-Pass Filter](Image 1.png)
+![RC Low-Pass Filter](Tran.png)
+![RC Low-Pass Filter](Waveform.png)
+![RC Low-Pass Filter](image 2.png)
 
 The AC simulation demonstrated the expected low-pass filter characteristics.
 
