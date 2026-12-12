@@ -345,7 +345,7 @@ This project provided practical experience in:
 
 ---
 
-## 12. Project Outcome
+## 12. Project Outcomes
 
 The project resulted in a custom ESP32-based home automation controller integrating relay switching, isolated digital inputs, analog signal acquisition, temperature sensing, serial communication, wireless interfaces, and analog output generation.
 
