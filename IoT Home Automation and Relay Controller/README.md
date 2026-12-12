@@ -179,7 +179,7 @@ The schematic contains the following major functional sections:
 
 Each section was organized to make the circuit structure easier to understand and to simplify the integration of different hardware functions.
 
-![ESP32 Home Automation Controller Schematic](Schematics/Home_Automation_Schematic.png)
+![IoT Home Automation Controller Schematic](Schematic.jpg)
 
 ---
 
@@ -230,7 +230,7 @@ The verification process covered:
 
 **The report records that no design violations were detected during the final DRC check.**
 
-![Home Automation Controller PCB Layout](PCB-Layout/Home_Automation_PCB.png)
+![IoT Home Automation Controller Schematic](PCB%20Layout.png)
 
 ---
 
@@ -254,7 +254,7 @@ The 3D model was also used to inspect mechanical clearances around connectors, m
 
 This review helps identify potential mechanical conflicts, incorrect footprint assignments, and component placement issues that may not be immediately visible in the two-dimensional PCB layout.
 
-![Home Automation Controller 3D PCB View](3D-Visualization/Home_Automation_3D.png)
+![Iot Home Automation Controller Schematic](3D%20Layout.png)
 
 ---
 
