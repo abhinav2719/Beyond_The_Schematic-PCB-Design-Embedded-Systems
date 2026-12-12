@@ -30,19 +30,19 @@ The schematic connects the CH340G IC with the USB interface, crystal oscillator,
 
 The schematic was converted into a physical PCB layout. Components were placed and electrical connections were routed, with a ground plane incorporated into the design.
 
-![USB-to-UART Converter PCB Design](PCB_Layout.png)
+![PCB Layout](PCB%20Layout.png)
 
 ### 3. 3D Visualization
 
 The 3D view provides a representation of the completed PCB, showing component placement, the USB connector, CH340G IC, and UART header.
 
-![USB-to-UART Converter PCB Design](3D_Layout.png)
+![USB-to-UART Converter PCB Design](3D%20Layout.png)
 
 ### 4. Panelized PCB Layout
 
 The individual PCB design was panelized to arrange multiple converter boards within a single manufacturing layout.
 
-![USB-to-UART Converter PCB Design](PCB_Panelised.png)
+![Panelized PCB](PCB%20Panelised.png)
 
 ## Design Verification and Manufacturing
 
