@@ -132,7 +132,7 @@ The schematic is divided into separate functional blocks, including:
 
 This modular organization makes the circuit easier to understand, maintain, and modify.
 
-![ESP32 Development Board Schematic](Schematics/ESP32_Schematic.png)
+![ESP32-WROOM-32D Microcontroller Development Board](Schematic.png)
 
 ---
 
@@ -172,7 +172,7 @@ Ground connections were distributed throughout the PCB to improve signal integri
 
 The components were arranged to maintain a compact board size while preserving accessibility and suitable spacing.
 
-![ESP32 Development Board PCB Layout](PCB-Layout/ESP32_PCB_Layout.png)
+![ESP32-WROOM-32D Microcontroller Development Board](PCB%20Layout.png)
 
 ---
 
@@ -194,7 +194,7 @@ The visualization provides a realistic representation of the assembled developme
 
 The 3D visualization helps identify potential mechanical conflicts, inspect component spacing, and validate the physical arrangement of the board.
 
-![ESP32 Development Board 3D Visualization](3D-Visualization/ESP32_3D_View.png)
+![ESP32-WROOM-32D Microcontroller Development Board](3D%20Layout.png)
 
 ---
 
